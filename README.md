@@ -4,7 +4,7 @@ This repository is for the SF Nexus website, a hub for the curation of science f
 
 # Relevant Sites
 
-A secondary site where Temple University's science fiction project has been showcased is our Omeka exhibit of science fiction book covers, available at: https://lcdssgeo.com/omeka-s/s/scifi/page/digitizing-science-fiction
+A secondary site where Temple University's science fiction project has been showcased is our Omeka exhibit of science fiction book covers, available in the Wayback Machine: https://web.archive.org/web/20260215162756/https://lcdssgeo.com/omeka-s/s/scifi/page/digitizing-science-fiction
 
 # Building locally
 
